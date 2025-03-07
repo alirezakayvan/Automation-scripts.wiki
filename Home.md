@@ -1,27 +1,16 @@
-# Home
-Welcome to the **Automation Scripts** project!  
-This Wiki provides detailed documentation for the Bash scripts available in this repository.  
-Whether you need to back up files, monitor system resources, or update your system with email notifications, you'll find all the information you need here.
+# 🏠 Welcome to the Automation Scripts Wiki!
+
+This Wiki contains detailed documentation about the scripts in this project.  
+Feel free to explore and contribute to the pages!
 
 ---
 
-## 📋 Scripts Overview
-1. **backup.sh:**  
-   - Creates a compressed backup of a specified directory.  
-   - Useful for automating regular backups.  
-
-2. **monitor.sh:**  
-   - Displays CPU, memory, and disk usage in real-time.  
-   - Helps in monitoring system performance quickly.  
-
-3. **update_system.sh:**  
-   - Updates system packages and sends log via email.  
-   - Ideal for keeping systems up-to-date with minimal effort.  
+## 📄 Table of Contents
+1. [Installation Guide](./Installation-Guide)  
+2. [Scripts Overview](./Scripts-Overview)  
+3. [Getting Started](./Getting-Started)  
+4. [FAQ](./FAQ)  
+5. [Contributing](./Contributing)  
+6. [Troubleshooting](./Troubleshooting)  
 
 ---
-
-## 🚀 Getting Started
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/alirezakayvan/automation-scripts.git
-   cd automation-scripts
