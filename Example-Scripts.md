@@ -5,16 +5,11 @@ This page provides example scripts with detailed explanations.
 ---
 
 ## 📦 Backup Script (`backup.sh`)
-Creates a compressed backup of a directory.
+Creates a compressed backup of a predefined directory.
 
 **Usage:**
 ```bash
-./backup.sh /path/to/source /path/to/backup
-```
-
-**Example:**
-```bash
-./backup.sh /home/user/documents /home/user/backup
+./backup.sh
 ```
 
 ---
