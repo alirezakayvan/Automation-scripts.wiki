@@ -12,5 +12,7 @@ Feel free to explore and contribute to the pages!
 4. [FAQ](./FAQ)  
 5. [Contributing](./Contributing)  
 6. [Troubleshooting](./Troubleshooting)  
+7. [Example Scripts](./Example-Scripts)  
+8. [Best Practices](./Best-Practices)
 
 ---
